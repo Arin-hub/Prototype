@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Discussion Forum - AlumniConnect</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-blue-600">AlumniConnect</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                    <a href="alumni.html" class="text-gray-700 hover:text-blue-600 transition">Alumni Directory</a>
+                    <a href="mentorship.html" class="text-gray-700 hover:text-blue-600 transition">Mentorship</a>
+                    <a href="events.html" class="text-gray-700 hover:text-blue-600 transition">Events</a>
+                    <a href="forum.html" class="text-gray-700 hover:text-blue-600 transition">Forum</a>
+                    <a href="login.html" class="text-gray-700 hover:text-blue-600 transition">Login</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+                <a href="index.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Home</a>
+                <a href="alumni.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Alumni Directory</a>
+                <a href="mentorship.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Mentorship</a>
+                <a href="events.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Events</a>
+                <a href="forum.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Forum</a>
+                <a href="login.html" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h2 class="text-3xl font-bold text-center mb-8">Discussion Forum Preview</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Forum Topic Card 1 -->
+            <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition transform hover:scale-105 cursor-pointer">
+                <h3 class="text-lg font-semibold mb-2">How to prepare for tech interviews?</h3>
+                <p class="text-gray-600">Replies: 24</p>
+            </div>
+            <!-- Forum Topic Card 2 -->
+            <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition transform hover:scale-105 cursor-pointer">
+                <h3 class="text-lg font-semibold mb-2">Best resources for learning data science</h3>
+                <p class="text-gray-600">Replies: 18</p>
+            </div>
+            <!-- Forum Topic Card 3 -->
+            <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition transform hover:scale-105 cursor-pointer">
+                <h3 class="text-lg font-semibold mb-2">Tips for effective networking</h3>
+                <p class="text-gray-600">Replies: 30</p>
+            </div>
+            <!-- Forum Topic Card 4 -->
+            <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition transform hover:scale-105 cursor-pointer">
+                <h3 class="text-lg font-semibold mb-2">How to balance work and study?</h3>
+                <p class="text-gray-600">Replies: 12</p>
+            </div>
+            <!-- Forum Topic Card 5 -->
+            <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition transform hover:scale-105 cursor-pointer">
+                <h3 class="text-lg font-semibold mb-2">Career paths in cybersecurity</h3>
+                <p class="text-gray-600">Replies: 20</p>
+            </div>
+            <!-- Forum Topic Card 6 -->
+            <div class="bg-white shadow-lg rounded-lg p-6 hover:shadow-xl transition transform hover:scale-105 cursor-pointer">
+                <h3 class="text-lg font-semibold mb-2">How to get internships abroad?</h3>
+                <p class="text-gray-600">Replies: 15</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul>
+                        <li><a href="alumni.html" class="hover:text-blue-400">Alumni Directory</a></li>
+                        <li><a href="mentorship.html" class="hover:text-blue-400">Mentorship</a></li>
+                        <li><a href="events.html" class="hover:text-blue-400">Events</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                    <p>Email: info@alumniconnect.com</p>
+                    <p>Phone: +1 (123) 456-7890</p>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-blue-400"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-blue-400"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-blue-400"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 text-center">
+                <p>&copy; 2023 AlumniConnect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-button" class="fixed bottom-4 right-4 bg-blue-600 text-white p-4 rounded-full shadow-lg cursor-pointer hover:bg-blue-700 transition">
+        <i class="fas fa-comments"></i>
+    </div>
+    <div id="chatbot-modal" class="fixed bottom-16 right-4 bg-white shadow-lg rounded-lg p-4 hidden w-80">
+        <div class="flex justify-between items-center mb-4">
+            <h3 class="font-semibold">Chatbot</h3>
+            <button id="close-chatbot" class="text-gray-500 hover:text-gray-700">&times;</button>
+        </div>
+        <div class="space-y-2">
+            <p class="text-sm text-gray-600">Hello! How can I help you today?</p>
+            <!-- Dummy chat messages -->
+            <div class="bg-gray-100 p-2 rounded">User: I need mentorship advice.</div>
+            <div class="bg-blue-100 p-2 rounded">Bot: Sure, let's connect you with an alumni!</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
