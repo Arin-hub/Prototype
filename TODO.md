@@ -11,5 +11,6 @@
 - [x] Create script.js (JavaScript for interactivity: chatbot modal toggle, mobile nav toggle, form handling)
 - [x] Integrate shared navbar and footer across all pages
 - [x] Add Tailwind CSS CDN and link JS in all HTML files
+- [x] Add institution name field to signup form
 - [ ] Test responsiveness and animations (use browser_action if needed)
 - [ ] Final refinements (ensure links work, add more dummy data if required)
